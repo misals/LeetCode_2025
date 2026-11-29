@@ -1231,6 +1231,7 @@
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/misals/LeetCode_2025/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/misals/LeetCode_2025/tree/master/0787-cheapest-flights-within-k-stops) |
+| [2076-process-restricted-friend-requests](https://github.com/misals/LeetCode_2025/tree/master/2076-process-restricted-friend-requests) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/misals/LeetCode_2025/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Shortest Path
 |  |
@@ -1243,6 +1244,7 @@
 | [0785-is-graph-bipartite](https://github.com/misals/LeetCode_2025/tree/master/0785-is-graph-bipartite) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/misals/LeetCode_2025/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/misals/LeetCode_2025/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
+| [2076-process-restricted-friend-requests](https://github.com/misals/LeetCode_2025/tree/master/2076-process-restricted-friend-requests) |
 ## String Matching
 |  |
 | ------- |

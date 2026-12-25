@@ -238,6 +238,7 @@
 | [0547-number-of-provinces](https://github.com/misals/LeetCode_2025/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/misals/LeetCode_2025/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/misals/LeetCode_2025/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/misals/LeetCode_2025/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/misals/LeetCode_2025/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/misals/LeetCode_2025/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/misals/LeetCode_2025/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -544,6 +545,7 @@
 | [0572-subtree-of-another-tree](https://github.com/misals/LeetCode_2025/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/misals/LeetCode_2025/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/misals/LeetCode_2025/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/misals/LeetCode_2025/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/misals/LeetCode_2025/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/misals/LeetCode_2025/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/misals/LeetCode_2025/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -592,6 +594,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/misals/LeetCode_2025/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/misals/LeetCode_2025/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/misals/LeetCode_2025/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/misals/LeetCode_2025/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/misals/LeetCode_2025/tree/master/0788-rotated-digits) |
 | [0830-largest-triangle-area](https://github.com/misals/LeetCode_2025/tree/master/0830-largest-triangle-area) |
 | [0900-reordered-power-of-2](https://github.com/misals/LeetCode_2025/tree/master/0900-reordered-power-of-2) |
@@ -1044,6 +1047,7 @@
 | [0231-power-of-two](https://github.com/misals/LeetCode_2025/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/misals/LeetCode_2025/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/misals/LeetCode_2025/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/misals/LeetCode_2025/tree/master/0672-bulb-switcher-ii) |
 | [0934-bitwise-ors-of-subarrays](https://github.com/misals/LeetCode_2025/tree/master/0934-bitwise-ors-of-subarrays) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/misals/LeetCode_2025/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1732-minimum-one-bit-operations-to-make-integers-zero](https://github.com/misals/LeetCode_2025/tree/master/1732-minimum-one-bit-operations-to-make-integers-zero) |

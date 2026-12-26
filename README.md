@@ -215,6 +215,7 @@
 | [3827-implement-router](https://github.com/misals/LeetCode_2025/tree/master/3827-implement-router) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/misals/LeetCode_2025/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
 | [3838-weighted-word-mapping](https://github.com/misals/LeetCode_2025/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/misals/LeetCode_2025/tree/master/3842-toggle-light-bulbs) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/misals/LeetCode_2025/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 | [3863-power-grid-maintenance](https://github.com/misals/LeetCode_2025/tree/master/3863-power-grid-maintenance) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/misals/LeetCode_2025/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -379,6 +380,7 @@
 | [3754-maximum-manhattan-distance-after-k-changes](https://github.com/misals/LeetCode_2025/tree/master/3754-maximum-manhattan-distance-after-k-changes) |
 | [3827-implement-router](https://github.com/misals/LeetCode_2025/tree/master/3827-implement-router) |
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/misals/LeetCode_2025/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
+| [3842-toggle-light-bulbs](https://github.com/misals/LeetCode_2025/tree/master/3842-toggle-light-bulbs) |
 | [3863-power-grid-maintenance](https://github.com/misals/LeetCode_2025/tree/master/3863-power-grid-maintenance) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/misals/LeetCode_2025/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 ## Union Find
@@ -445,6 +447,7 @@
 | [3634-minimum-removals-to-balance-array](https://github.com/misals/LeetCode_2025/tree/master/3634-minimum-removals-to-balance-array) |
 | [3712-minimum-cost-to-make-arrays-identical](https://github.com/misals/LeetCode_2025/tree/master/3712-minimum-cost-to-make-arrays-identical) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/misals/LeetCode_2025/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/misals/LeetCode_2025/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -759,6 +762,7 @@
 | [3790-fruits-into-baskets-ii](https://github.com/misals/LeetCode_2025/tree/master/3790-fruits-into-baskets-ii) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/misals/LeetCode_2025/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3838-weighted-word-mapping](https://github.com/misals/LeetCode_2025/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/misals/LeetCode_2025/tree/master/3842-toggle-light-bulbs) |
 ## Design
 |  |
 | ------- |
